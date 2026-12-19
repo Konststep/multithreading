@@ -23,7 +23,7 @@ void oper() {
         bool done = false;
         std::this_thread::sleep_for(std::chrono::seconds(2));
         {
-            if (clients >= 0) {
+            if (clients > 0) {
                 clients--;
                 std::cout << "Операционист. Осталось: " << clients << "\n";
             }
